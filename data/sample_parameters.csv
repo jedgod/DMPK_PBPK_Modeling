@@ -1,0 +1,13 @@
+parameter,value,unit,notes
+dose_adc,100,normalized mg,Illustrative ADC starting amount
+drug_antibody_ratio,4,unitless,Typical DAR placeholder
+adc_systemic_clearance,0.015,L/hr,Illustrative mAb/ADC clearance
+tumor_linker_release,0.03,1/hr,Local payload release placeholder
+hepatic_clearance,0.8,L/hr,Payload hepatic clearance placeholder
+renal_clearance,0.35,L/hr,Payload renal clearance placeholder
+flow_liver,1.2,L/hr,Hepatic portal/arterial blood flow
+flow_kidney,0.9,L/hr,Renal blood flow
+flow_tumor,0.08,L/hr,Tumor blood flow
+flow_lung,5.0,L/hr,Lung (cardiac output); equals sum of all other tissue flows
+flow_spleen,0.25,L/hr,Splenic blood flow
+flow_rest,2.57,L/hr,Remainder tissue flow (rest = 5.0 - 1.2 - 0.9 - 0.08 - 0.25 = 2.57)
